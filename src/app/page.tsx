@@ -50,7 +50,7 @@ export default function Home() {
         >
           <InvitationCard
             src="/images/invitation/invitation-one-hq.webp"
-            alt="Wedding invitation for Ananta and Shantanu; save the date and schedule of events for 1 and 2 February 2027"
+            alt="Wedding invitation for Shantanu and Ananta; save the date and schedule of events for 1 and 2 February 2027"
             boundaries={[0, 35, 49, 61, 79, 100]}
           />
           <SaveDate />

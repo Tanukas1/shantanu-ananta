@@ -3,18 +3,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://riteshreet.lovable.app"),
-  title: "Ananta & Shantanu | Wedding Invitation",
-  description: "Join Ananta & Shantanu to celebrate their wedding on 1 & 2 February 2027 at Vetiver Grand, Jabalpur.",
+  title: "Shantanu & Ananta | Wedding Invitation",
+  description: "Join Shantanu & Ananta to celebrate their wedding on 1 & 2 February 2027 at Vetiver Grand, Jabalpur.",
   openGraph: {
-    title: "Ananta & Shantanu | Wedding Invitation",
+    title: "Shantanu & Ananta | Wedding Invitation",
     description: "A celebration of love in Jabalpur, 1 & 2 February 2027.",
     type: "website",
     images: ["/images/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ananta & Shantanu | Wedding Invitation",
-    description: "Join Ananta & Shantanu to celebrate their wedding on 1 & 2 February 2027 at Vetiver Grand, Jabalpur.",
+    title: "Shantanu & Ananta | Wedding Invitation",
+    description: "Join Shantanu & Ananta to celebrate their wedding on 1 & 2 February 2027 at Vetiver Grand, Jabalpur.",
     images: ["/images/og-image.png"],
   },
   icons: {
