@@ -79,7 +79,7 @@ export default function Home() {
         >
           <InvitationCard
             src="/images/invitation/last-page.webp"
-            alt="Cordially invited by, welcoming you, awaiting your gracious presence, and warm wishes from the Pandey and Gupta families"
+            alt="Cordially invited by, welcoming you, awaiting your gracious presence, and warm wishes from the Gupta and Pandey families"
             boundaries={[0, 29, 56, 100]}
             width={765}
             height={1360}
